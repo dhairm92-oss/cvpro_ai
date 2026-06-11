@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import '../models/cv_model.dart';
 
 class AIService {
-  static const String _apiKey = 'AQ.Ab8RN6IWu3Diot5CklTvfEOilLU9WspqHS_dciIu1HiwI-GDyQ';
+  static const String _apiKey = 'YOUR_API_KEY';
   static const String _baseUrl = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
   static Future<Map<String, String>> enhanceCV(CVModel cv) async {
     final prompt = _buildPrompt(cv);
